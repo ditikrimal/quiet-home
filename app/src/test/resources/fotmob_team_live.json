@@ -1,0 +1,86 @@
+{
+ "overview": {
+  "hasOngoingMatch": true,
+  "nextMatch": {
+   "id": 5881226,
+   "pageUrl": "/matches/1-fc-koln-vs-bayern-munchen/2ue2rs#5881226",
+   "opponent": {
+    "id": 8722,
+    "name": "Köln",
+    "score": 0
+   },
+   "home": {
+    "id": 9823,
+    "name": "Bayern München",
+    "score": 2
+   },
+   "away": {
+    "id": 8722,
+    "name": "Köln",
+    "score": 1
+   },
+   "displayTournament": false,
+   "notStarted": false,
+   "tournament": {
+    "name": "Bundesliga",
+    "stage": "",
+    "leagueId": 54
+   },
+   "status": {
+    "utcTime": "2026-11-20T19:30:00.000Z",
+    "started": true,
+    "cancelled": false,
+    "finished": false
+   },
+   "odds": null,
+   "liveTime": {
+    "short": "67'",
+    "shortKey": "",
+    "long": "00:01",
+    "longKey": ""
+   },
+   "startDay": "Tomorrow"
+  },
+  "lastMatch": {
+   "id": 5881220,
+   "pageUrl": "/matches/bayern-munchen-vs-mainz-05/37vb95#5881220",
+   "opponent": {
+    "id": 9905,
+    "name": "Mainz",
+    "score": 1
+   },
+   "home": {
+    "id": 9905,
+    "name": "Mainz",
+    "score": 1
+   },
+   "away": {
+    "id": 9823,
+    "name": "Bayern München",
+    "score": 2
+   },
+   "displayTournament": false,
+   "result": 1,
+   "notStarted": false,
+   "tournament": {
+    "name": "Bundesliga",
+    "stage": "",
+    "leagueId": 54
+   },
+   "status": {
+    "utcTime": "2026-11-07T14:30:00.000Z",
+    "finished": true,
+    "started": true,
+    "cancelled": false,
+    "awarded": false,
+    "scoreStr": "1 - 2",
+    "reason": {
+     "short": "FT",
+     "shortKey": "fulltime_short",
+     "long": "Full-Time",
+     "longKey": "finished"
+    }
+   }
+  }
+ }
+}
