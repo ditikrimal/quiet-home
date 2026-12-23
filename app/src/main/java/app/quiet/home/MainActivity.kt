@@ -10,6 +10,7 @@ import app.quiet.home.ui.HomeScreen
 import app.quiet.home.data.HostedWidgets
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
+import app.quiet.home.ui.IdleVeil
 
 class MainActivity : ComponentActivity() {
     private val vm: HomeViewModel by viewModels()
@@ -37,7 +38,7 @@ class MainActivity : ComponentActivity() {
             }
         })
         feed = app.quiet.home.data.Feed(this).also { app.quiet.home.data.Feed.current = it; it.connect() }
-        setContent { HomeScreen(vm) }
+        setContent { HomeScreen(vm); IdleVeil(window) }
         app.quiet.home.data.Photos.start(this)
         lifecycleScope.launch {
             app.quiet.home.data.Photos.pickRequests.collect {
@@ -55,6 +56,11 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
+
+    /** Every touch counts as use; the one that wakes a black screen does nothing else, so it can't open an app. */
+    override fun dispatchTouchEvent(ev: android.view.MotionEvent): Boolean =
+        if (app.quiet.home.ui.Idle.touch(ev)) true else super.dispatchTouchEvent(ev)
+    override fun onWindowFocusChanged(hasFocus: Boolean) { super.onWindowFocusChanged(hasFocus); app.quiet.home.ui.Idle.inFront(hasFocus) }
 
     private var feed: app.quiet.home.data.Feed? = null
     override fun onAttachedToWindow() { super.onAttachedToWindow(); feed?.windowAttached() }

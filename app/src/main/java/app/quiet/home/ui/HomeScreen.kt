@@ -111,7 +111,7 @@ fun HomeScreen(vm: HomeViewModel, onOpenSettings: () -> Unit = {}) {
         if (vm.drawerOpen.collectAsStateWithLifecycle().value || vm.settingsOpen.collectAsStateWithLifecycle().value) 0f else 1f, label = "home")
     Box(Modifier.fillMaxSize()) {
     BoxWithConstraints(
-        Modifier.fillMaxSize().homeDepth().graphicsLayer { alpha = homeAlpha * (1f - feedProgress); translationX = feedProgress * size.width * 0.25f }.statusBarsPadding().navigationBarsPadding().pointerInput(editing) {
+        Modifier.fillMaxSize().homeDepth().burnDrift().graphicsLayer { alpha = homeAlpha * (1f - feedProgress); translationX = feedProgress * size.width * 0.25f }.statusBarsPadding().navigationBarsPadding().pointerInput(editing) {
             if (editing) return@pointerInput
             var acc = 0f
             detectVerticalDragGestures(onDragStart = { acc = 0f }, onDragEnd = {
