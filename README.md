@@ -3,6 +3,12 @@
 A dot-matrix home screen for Nothing phones: black tiles and circles, Nothing's dot fonts for numbers,
 dotted icons, one accent colour. No root needed.
 
+<p>
+  <img src="docs/screenshots/home.png" alt="Home screen" width="240">
+  <img src="docs/screenshots/edit-mode.png" alt="Edit mode" width="240">
+  <img src="docs/screenshots/folder.png" alt="Folder" width="240">
+</p>
+
 ## Download
 
 Get the latest **QuietHome.zip** from [Releases](../../releases). It has the launcher, two dotted icon
